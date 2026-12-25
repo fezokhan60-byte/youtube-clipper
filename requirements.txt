@@ -1,0 +1,3 @@
+gradio
+yt-dlp
+faster-whisper
